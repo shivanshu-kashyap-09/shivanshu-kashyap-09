@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:f97316&height=160&section=header&text=Shivanshu%20Kashyap&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%2FML%20%26%20Deep%20Learning%20Enthusiast&descAlignY=62&descSize=16" width="100%" />
+# 👋 Hi, I'm Shivanshu Kashyap
 
 <a href="https://shivanshu-kashyap.onrender.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=F97316&center=true&vCenter=true&width=620&lines=Full+Stack+Developer+%7C+MERN+%26+FastAPI;Building+AI-Powered+Systems+%26+Multi-Tenant+Apps;Exploring+Deep+Learning+%26+LLM+Agents;Open+to+Full-Time+Roles+%26+Freelance+Builds" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F97316&center=true&vCenter=true&width=620&lines=Full+Stack+Developer+%7C+MERN+%26+FastAPI;Building+AI-Powered+Systems+%26+Multi-Tenant+Apps;Exploring+Deep+Learning+%26+LLM+Agents;Open+to+Full-Time+Roles+%26+Freelance+Builds" alt="Typing SVG" />
 </a>
-
-<br/>
 
 [![Portfolio](https://img.shields.io/badge/Live%20Portfolio-shivanshu--kashyap.onrender.com-f97316?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shivanshu-kashyap.onrender.com/)
 [![Hire Me](https://img.shields.io/badge/Hire%20Me-Available%20for%20Opportunities-22c55e?style=for-the-badge&logo=handshake&logoColor=white)](mailto:kashyapshivanshu63@gmail.com?subject=Hiring%20Inquiry%20-%20Full%20Stack%20%2F%20AI-ML%20Developer)
@@ -106,5 +104,3 @@ I'm a **Full Stack Developer** from Uttarakhand, India, focused on building **sc
 
 **DevOps, Cloud & Tools**  
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=%2300C7B7) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,50:1e293b,100:0f172a&height=100&section=footer" width="100%" />
