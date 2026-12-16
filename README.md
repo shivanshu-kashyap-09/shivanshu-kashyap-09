@@ -8,7 +8,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/🌐%20Live%20Portfolio-shivanshu--kashyap.onrender.com-f97316?style=for-the-badge)](https://shivanshu-kashyap.onrender.com/)
+[![Portfolio](https://img.shields.io/badge/Live%20Portfolio-shivanshu--kashyap.onrender.com-f97316?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shivanshu-kashyap.onrender.com/)
 [![Hire Me](https://img.shields.io/badge/Hire%20Me-Available%20for%20Opportunities-22c55e?style=for-the-badge&logo=handshake&logoColor=white)](mailto:kashyapshivanshu63@gmail.com?subject=Hiring%20Inquiry%20-%20Full%20Stack%20%2F%20AI-ML%20Developer)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivanshu-kashyap-18b426244/)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/shivanshu_kashyap_09)
@@ -54,10 +54,10 @@ I'm a **Full Stack Developer** from Uttarakhand, India, focused on building **sc
 </div>
 
 <details>
-<summary>📈 <b>Click to view: Contribution Activity Graph</b></summary>
+<summary>📈 <b>Click to view: Contribution Heatmap</b></summary>
 <br/>
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivanshu-kashyap-09&theme=tokyo-night&hide_border=true" width="100%" />
+  <img src="https://ghchart.rshah.org/f97316/shivanshu-kashyap-09" alt="Shivanshu Kashyap's GitHub Contribution Chart" width="100%" />
 </div>
 </details>
 
