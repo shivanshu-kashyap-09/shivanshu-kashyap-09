@@ -15,11 +15,13 @@
 ---
 
 ### 👨‍💻 About Me
-- 🔭 Currently exploring **Machine Learning**, **Deep Learning**, and **AI-integrated Full Stack systems**
-- 💡 Passionate about building **scalable web applications**, **enterprise backends**, and **AI-driven tools**
-- 🤝 Open to collaborate with **IT companies, startups, and open-source communities**
-- 🎯 Goal: **Full Stack Developer with strong AI/ML integration expertise**
-- ⚡ Fun Fact: *"Consistency is the key to success."*
+
+I'm a **Full Stack Developer** from Uttarakhand, India, focused on building **scalable web platforms**, **multi-tenant backends**, and **AI-powered applications**. I enjoy taking products from idea to production — whether that's architecting order-orchestration engines (**Nexora**), building AI assessment tools (**Veda AI**), or integrating **LLMs, FastAPI, React, and ML/DL workflows** into real-world software.
+
+- 🛠️ **Core Focus:** Full Stack Web (React, Node.js, FastAPI, MongoDB) & AI/ML Integration
+- 🌱 **Currently Exploring:** Deep Learning, LLM Agents, and Cloud-Native Architectures
+- 🤝 **Open To:** Full-time roles, freelance/contract builds, and high-impact open-source collaboration
+- ⚡ **Motto:** *"Consistency turns ideas into shipped products."*
 
 ---
 
