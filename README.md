@@ -5,6 +5,7 @@
 **Full Stack Developer | AI/ML & Deep Learning Enthusiast**  
 📍 Uttarakhand, India • 🗓️ On GitHub since Oct 2024
 
+[![Hire Me](https://img.shields.io/badge/Hire%20Me-Available%20for%20Opportunities-22c55e?style=for-the-badge&logo=handshake&logoColor=white)](mailto:kashyapshivanshu63@gmail.com?subject=Hiring%20Inquiry%20-%20Full%20Stack%20%2F%20AI-ML%20Developer)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivanshu-kashyap-18b426244/)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/shivanshu_kashyap_09)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kashyapshivanshu63@gmail.com)
