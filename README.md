@@ -43,13 +43,16 @@ I'm a **Full Stack Developer & AI/ML Enthusiast** from **Uttarakhand, India**, p
 
 ---
 
-### 📊 Real GitHub Activity (Last 12 Months)
+### 📊 Real GitHub Activity (Year-Wise Breakdown)
 
-| Metric | Value |
-| :--- | :--- |
-| 🔥 **Total Contributions** | **1,158** (`93` public commits, `10` PRs, `1,050` private contributions) |
-| 📦 **Public Repositories** | **23** |
-| 🧠 **Primary Languages (by repo count)** | JavaScript (`19`), Java (`6`), Python (`2`), TypeScript (`2`), Dart (`1`), C (`1`) |
+| Year | Total Contributions | Public Commits | Pull Requests | Private Contributions | View on GitHub |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **2026** | **1,143** | `90` | `8` | `1,040` | [View 2026 ↗](https://github.com/shivanshu-kashyap-09?tab=overview&from=2026-01-01&to=2026-12-31) |
+| **2025** | **460** | `199` | `61` | `188` | [View 2025 ↗](https://github.com/shivanshu-kashyap-09?tab=overview&from=2025-01-01&to=2025-12-31) |
+| **2024** *(from Oct)* | **15** | `8` | `0` | `0` | [View 2024 ↗](https://github.com/shivanshu-kashyap-09?tab=overview&from=2024-01-01&to=2024-12-31) |
+| **2023** | **0** | `0` | `0` | `0` | *(Joined Oct 2024)* |
+
+> **All-Time Total (`2024–2026`):** **1,618 Contributions** • **Public Repositories:** **23** • **Top Languages:** JavaScript (`19`), Java (`6`), Python (`2`), TypeScript (`2`), Dart (`1`), C (`1`)
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=shivanshu-kashyap-09&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
