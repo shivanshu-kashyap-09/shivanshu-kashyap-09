@@ -20,16 +20,23 @@
 
 ### 👨‍💻 About Me
 
-I'm a **Full Stack Developer** from Uttarakhand, India, focused on building **scalable web platforms**, **multi-tenant backends**, and **AI-powered applications**. I enjoy taking products from idea to production — whether that's architecting order-orchestration engines (**Nexora**), building AI assessment tools (**Veda AI**), or integrating **LLMs, FastAPI, React, and ML/DL workflows** into real-world software.
+> **"Turning complex ideas into scalable, AI-powered products — from backend architecture to pixel-clean UI."**
+
+I'm a **Full Stack Developer & AI/ML Enthusiast** from **Uttarakhand, India**, passionate about engineering production-grade web applications and intelligent software systems. Whether it's designing multi-tenant order-orchestration engines (**[Nexora](https://github.com/shivanshu-kashyap-09/NEXORA_Backend)**), building AI assessment platforms (**[Veda AI](https://github.com/shivanshu-kashyap-09/veda-ai)**), or shipping full-stack MERN & FastAPI apps, I focus on **clean architecture, performance, and real-world impact**.
+
+| Focus Area | What I Do |
+| :--- | :--- |
+| 🚀 **Full Stack Engineering** | Architecting end-to-end web & mobile apps using **React, React Native, Node.js, Express, FastAPI, MongoDB, and MySQL** |
+| 🤖 **AI / ML & Deep Learning** | Integrating **LLM agents, TensorFlow models, OpenCV pipelines, and NumPy/Pandas** workflows into live products |
+| ☁️ **Cloud & DevOps** | Containerizing & shipping scalable services with **Docker, Kubernetes, Git, Render, and Vercel** |
+| 🤝 **Collaboration & Hiring** | Open to **Full-Time SDE / Full-Stack / AI-ML roles**, **startup MVPs**, and **open-source** — [Let's connect!](mailto:kashyapshivanshu63@gmail.com) |
 
 <details>
-<summary>🔍 <b>Click to expand: What I Build &amp; Engineering Focus</b></summary>
+<summary>🔍 <b>More About My Workflow &amp; Links</b></summary>
 <br/>
 
-- 🛠️ **Full Stack Architecture:** End-to-end apps with React, Node.js, Express, FastAPI, MongoDB, and MySQL.
-- 🤖 **AI & ML Integration:** LLM agents, computer vision (OpenCV), and deep learning pipelines (TensorFlow, NumPy, Pandas).
-- 🌐 **Portfolio & Live Demos:** Check out my live work at **[shivanshu-kashyap.onrender.com](https://shivanshu-kashyap.onrender.com/)**.
-- 🤝 **Collaboration:** Open to full-time SDE roles, startup MVPs, and open-source contributions.
+- 🌐 **Live Portfolio:** [shivanshu-kashyap.onrender.com](https://shivanshu-kashyap.onrender.com/)
+- 💼 **LinkedIn:** [linkedin.com/in/shivanshu-kashyap-18b426244](https://www.linkedin.com/in/shivanshu-kashyap-18b426244/)
 - ⚡ **Motto:** *"Consistency turns ideas into shipped products."*
 
 </details>
